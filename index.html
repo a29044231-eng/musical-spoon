@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Songmail</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="shell">
+<header><div class="logo">♫ songmail</div><p>A little letter. A little song. Something to keep.</p></header>
+<section class="intro"><small>SEND A LITTLE SOMETHING</small><h1>Some songs say<br><em>what words can't.</em></h1><p>Write someone a note and attach a song that reminds you of them.</p></section>
+<section class="panel"><h2>Send a letter</h2><form id="send-form">
+<label>Their name</label><input id="to" maxlength="80" placeholder="Who is it for?" required>
+<label>Your name <span>(optional)</span></label><input id="from" maxlength="80" placeholder="Leave blank to stay anonymous">
+<label>Your letter</label><textarea id="message" maxlength="2000" rows="5" placeholder="Write something from the heart..." required></textarea>
+<label>Song link</label><input id="song" type="url" placeholder="https://open.spotify.com/..." required>
+<button id="send-button">Send letter ♡</button><p id="send-status" class="status"></p></form></section>
+<section class="find"><small>YOUR LETTERS ARE WAITING</small><h2>Looking for a letter?</h2><p>Enter your name to find letters sent to you.</p>
+<form id="search-form"><input id="search-name" maxlength="80" placeholder="Enter your name" required><button>Find mine</button></form><p id="search-status" class="status"></p><div id="letters"></div></section>
+<footer>Made with a little love ♡</footer></main><script src="/script.js"></script></body></html>
